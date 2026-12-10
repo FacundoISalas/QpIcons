@@ -1,10 +1,10 @@
 @font-face {
   font-family: 'mdi';
-  src:  url('fonts/mdi.eot?bmb69j');
-  src:  url('fonts/mdi.eot?bmb69j#iefix') format('embedded-opentype'),
-    url('fonts/mdi.ttf?bmb69j') format('truetype'),
-    url('fonts/mdi.woff?bmb69j') format('woff'),
-    url('fonts/mdi.svg?bmb69j#mdi') format('svg');
+  src:  url('fonts/mdi.eot?lx4ak9');
+  src:  url('fonts/mdi.eot?lx4ak9#iefix') format('embedded-opentype'),
+    url('fonts/mdi.ttf?lx4ak9') format('truetype'),
+    url('fonts/mdi.woff?lx4ak9') format('woff'),
+    url('fonts/mdi.svg?lx4ak9#mdi') format('svg');
   font-weight: normal;
   font-style: normal;
   font-display: block;
@@ -25,6 +25,9 @@
   -moz-osx-font-smoothing: grayscale;
 }
 
+.mdi-shield-check-outline:before {
+  content: "\eb05";
+}
 .mdi-cog-transfer-outline:before {
   content: "\eb01";
 }

@@ -1,10 +1,10 @@
 @font-face {
   font-family: 'mdi';
-  src:  url('fonts/mdi.eot?3pd8x0');
-  src:  url('fonts/mdi.eot?3pd8x0#iefix') format('embedded-opentype'),
-    url('fonts/mdi.ttf?3pd8x0') format('truetype'),
-    url('fonts/mdi.woff?3pd8x0') format('woff'),
-    url('fonts/mdi.svg?3pd8x0#mdi') format('svg');
+  src:  url('fonts/mdi.eot?xy104j');
+  src:  url('fonts/mdi.eot?xy104j#iefix') format('embedded-opentype'),
+    url('fonts/mdi.ttf?xy104j') format('truetype'),
+    url('fonts/mdi.woff?xy104j') format('woff'),
+    url('fonts/mdi.svg?xy104j#mdi') format('svg');
   font-weight: normal;
   font-style: normal;
   font-display: block;
@@ -25,6 +25,15 @@
   -moz-osx-font-smoothing: grayscale;
 }
 
+.mdi-wrench:before {
+  content: "\eb0c";
+}
+.mdi-wrench-cog:before {
+  content: "\eb0d";
+}
+.mdi-account-group:before {
+  content: "\eb0e";
+}
 .mdi-handshake-outline:before {
   content: "\eb06";
 }
